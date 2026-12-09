@@ -1,1 +1,5 @@
-# Guia Web - Santiago Yepez - Tel 12345678
+# Guia Web - Santiago Yepez
+Tel 12345678 - ventas@guiaweb.com
+Catalogo 5 laptops con Detalle, Buscador, Carrito Venta y Devolucion
+Link: https://santiago-1983.github.io/actividad-integradora-guia-web/
+Correr: flutter run -d chrome --web-port 5000
